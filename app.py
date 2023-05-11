@@ -11,3 +11,6 @@ def chat(q: str, dictt: dict) -> str:
 async def chatbot_endpoint(q: str, dictt: dict):
     response = getReply(q, dictt)
     return {"response": response}
+@app.get("/")
+async def home():
+    return "<h1>Hello World</h1>"
