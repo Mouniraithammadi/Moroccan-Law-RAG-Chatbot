@@ -54,7 +54,7 @@ def start2():
 prompt = ""
 
 
-def getReply(q, dictt={}):
+def getReply(q, loadchat):
     q = str(q)
     result = get(check(q).vector)
 
@@ -62,7 +62,7 @@ def getReply(q, dictt={}):
     # index = int(str(result["results"][0]["matches"][0]["id"]).replace("text",""))
     contexts = [chunks[i] for i in index]
 
-    reply = chat(q, contexts)
+    reply = chat(q, contexts , loadchat)
 
     return reply
 
