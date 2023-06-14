@@ -1,23 +1,18 @@
-import array
+from flask import Flask, request
+# from main import getReply
+def getReply(q):
+    return "you say "+ q
+app = Flask(__name__)
 
-from fastapi import FastAPI
-from main import  getReply
-app = FastAPI()
-# from main import chat
-# define your chat function here
-def chat(q: str, dictt: dict) -> str:
-    # your implementation here
-    return "Hello, you said: " + q
+@app.route('/chatbot', methods=['POST'])
+def api():
+    q = request.form.get('q')
+    dictt = request.form.get('contexts')
 
-@app.post("/chatbot")
-async def chatbot_endpoint(q: str, contexts: dict):
+    reply = getReply(q)
+    print(dictt)
 
-    response = getReply(q, contexts.get("data"))
-    return {"response": response}
+    return reply
 
-"""
-("
-
- "{"data" : [    { rol : "user"  ,    content : "hi!"} ,   {rol : "assistance"  , "content"}]})"""
-data = []
-data2 = [{"audio_path" : data[1][i] , "transcription":data[0][1]} for i in range(len(data[0]))]
+if __name__ == '__main__':
+    app.run()
