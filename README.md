@@ -368,7 +368,7 @@ These examples illustrate the intended use cases. Answer quality depends on the 
 ## 📂 Project Structure
 
 ```text
-droit_chatbot_backend/
+Moroccan-Law-RAG-Chatbot/
 │
 ├── app.py                    # Flask application and API endpoint
 ├── main.py                   # Document indexing and RAG pipeline
@@ -415,9 +415,9 @@ droit_chatbot_backend/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Mouniraithammadi/droit_chatbot_backend.git
+git clone https://github.com/Mouniraithammadi/Moroccan-Law-RAG-Chatbot.git
 
-cd droit_chatbot_backend
+cd Moroccan-Law-RAG-Chatbot
 ```
 
 ### 2. Create a Virtual Environment
@@ -926,3 +926,7 @@ Software Engineering | Data Engineering | Artificial Intelligence
 ⭐ If you find this project useful, consider giving it a star.
 
 </div>
+
+---
+
+**Topics** · [python](https://github.com/topics/python) · [retrieval-augmented-generation](https://github.com/topics/retrieval-augmented-generation) · [pinecone](https://github.com/topics/pinecone) · [nlp](https://github.com/topics/nlp)
